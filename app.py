@@ -154,6 +154,7 @@ st.markdown(
 )
 
 
+st.markdown("**Created by:** AYUSH UPADHYAY · **Roll No:** E23CSEU1146")
 @st.cache_data
 def load_all_data():
     daily = pd.read_csv(DATA_DIR / "compiled_market_data.csv", parse_dates=["date"])
