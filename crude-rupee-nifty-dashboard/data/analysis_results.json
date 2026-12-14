@@ -1,0 +1,3121 @@
+{
+  "key_metrics": {
+    "latest_date": "2026-12-14",
+    "start_date": "2016-04-01",
+    "ytd_base_date": "2025-12-31",
+    "years_span": 10.7,
+    "series": {
+      "brent_usd": {
+        "label": "Brent (USD)",
+        "latest_level": 83.77,
+        "ytd_pct": 37.67,
+        "total_return_pct": 111.22,
+        "cagr_pct": 7.24,
+        "ann_vol_pct": 41.62
+      },
+      "usd_inr": {
+        "label": "USD/INR",
+        "latest_level": 92.13,
+        "ytd_pct": 2.63,
+        "total_return_pct": 39.07,
+        "cagr_pct": 3.13,
+        "ann_vol_pct": 6.11
+      },
+      "brent_inr": {
+        "label": "Brent (INR)",
+        "latest_level": 7717.73,
+        "ytd_pct": 41.29,
+        "total_return_pct": 193.74,
+        "cagr_pct": 10.59,
+        "ann_vol_pct": 42.53
+      },
+      "nifty50": {
+        "label": "Nifty 50",
+        "latest_level": 25881.25,
+        "ytd_pct": -0.95,
+        "total_return_pct": 235.55,
+        "cagr_pct": 11.98,
+        "ann_vol_pct": 16.09
+      },
+      "nifty500": {
+        "label": "Nifty 500",
+        "latest_level": 24184.8,
+        "ytd_pct": 1.31,
+        "total_return_pct": 275.22,
+        "cagr_pct": 13.15,
+        "ann_vol_pct": 16.03
+      }
+    }
+  },
+  "current_signal": {
+    "as_of_date": "2026-12-14",
+    "status": "STAND DOWN",
+    "level": "GREEN",
+    "rationale": "Neither FX stress (20D USD/INR > +1%) nor elevated India VIX (>= 18) is triggered.",
+    "fx_20d_pct": -2.02,
+    "brent_inr_20d_pct": -14.36,
+    "brent_usd_20d_pct": -12.59,
+    "india_vix": 14.92,
+    "nifty50_vol_20d_pct": 15.97
+  },
+  "correlations": {
+    "daily": {
+      "n_obs": 2630,
+      "pearson": {
+        "brent_usd": {
+          "brent_usd": 1.0,
+          "usd_inr": 0.0625,
+          "brent_inr": 0.9896,
+          "nifty50": 0.0494,
+          "nifty500": 0.0401
+        },
+        "usd_inr": {
+          "brent_usd": 0.0625,
+          "usd_inr": 1.0,
+          "brent_inr": 0.2052,
+          "nifty50": -0.1386,
+          "nifty500": -0.1354
+        },
+        "brent_inr": {
+          "brent_usd": 0.9896,
+          "usd_inr": 0.2052,
+          "brent_inr": 1.0,
+          "nifty50": 0.028,
+          "nifty500": 0.0195
+        },
+        "nifty50": {
+          "brent_usd": 0.0494,
+          "usd_inr": -0.1386,
+          "brent_inr": 0.028,
+          "nifty50": 1.0,
+          "nifty500": 0.9765
+        },
+        "nifty500": {
+          "brent_usd": 0.0401,
+          "usd_inr": -0.1354,
+          "brent_inr": 0.0195,
+          "nifty50": 0.9765,
+          "nifty500": 1.0
+        }
+      },
+      "spearman": {
+        "brent_usd": {
+          "brent_usd": 1.0,
+          "usd_inr": -0.0081,
+          "brent_inr": 0.9797,
+          "nifty50": 0.0519,
+          "nifty500": 0.0443
+        },
+        "usd_inr": {
+          "brent_usd": -0.0081,
+          "usd_inr": 1.0,
+          "brent_inr": 0.1539,
+          "nifty50": -0.127,
+          "nifty500": -0.1274
+        },
+        "brent_inr": {
+          "brent_usd": 0.9797,
+          "usd_inr": 0.1539,
+          "brent_inr": 1.0,
+          "nifty50": 0.0329,
+          "nifty500": 0.0263
+        },
+        "nifty50": {
+          "brent_usd": 0.0519,
+          "usd_inr": -0.127,
+          "brent_inr": 0.0329,
+          "nifty50": 1.0,
+          "nifty500": 0.9661
+        },
+        "nifty500": {
+          "brent_usd": 0.0443,
+          "usd_inr": -0.1274,
+          "brent_inr": 0.0263,
+          "nifty50": 0.9661,
+          "nifty500": 1.0
+        }
+      },
+      "log_pearson": {
+        "brent_usd": {
+          "brent_usd": 1.0,
+          "usd_inr": 0.0574,
+          "brent_inr": 0.9897,
+          "nifty50": 0.0598,
+          "nifty500": 0.05
+        },
+        "usd_inr": {
+          "brent_usd": 0.0574,
+          "usd_inr": 1.0,
+          "brent_inr": 0.1999,
+          "nifty50": -0.1377,
+          "nifty500": -0.1345
+        },
+        "brent_inr": {
+          "brent_usd": 0.9897,
+          "usd_inr": 0.1999,
+          "brent_inr": 1.0,
+          "nifty50": 0.0389,
+          "nifty500": 0.0297
+        },
+        "nifty50": {
+          "brent_usd": 0.0598,
+          "usd_inr": -0.1377,
+          "brent_inr": 0.0389,
+          "nifty50": 1.0,
+          "nifty500": 0.9767
+        },
+        "nifty500": {
+          "brent_usd": 0.05,
+          "usd_inr": -0.1345,
+          "brent_inr": 0.0297,
+          "nifty50": 0.9767,
+          "nifty500": 1.0
+        }
+      },
+      "p_values": {
+        "brent_usd": {
+          "brent_usd": 0.0,
+          "usd_inr": 0.001331,
+          "brent_inr": 0.0,
+          "nifty50": 0.011316,
+          "nifty500": 0.03952
+        },
+        "usd_inr": {
+          "brent_usd": 0.001331,
+          "usd_inr": 0.0,
+          "brent_inr": 0.0,
+          "nifty50": 0.0,
+          "nifty500": 0.0
+        },
+        "brent_inr": {
+          "brent_usd": 0.0,
+          "usd_inr": 0.0,
+          "brent_inr": 0.0,
+          "nifty50": 0.151233,
+          "nifty500": 0.318662
+        },
+        "nifty50": {
+          "brent_usd": 0.011316,
+          "usd_inr": 0.0,
+          "brent_inr": 0.151233,
+          "nifty50": 0.0,
+          "nifty500": 0.0
+        },
+        "nifty500": {
+          "brent_usd": 0.03952,
+          "usd_inr": 0.0,
+          "brent_inr": 0.318662,
+          "nifty50": 0.0,
+          "nifty500": 0.0
+        }
+      }
+    },
+    "weekly": {
+      "n_obs": 560,
+      "pearson": {
+        "brent_usd": {
+          "brent_usd": 1.0,
+          "usd_inr": 0.119,
+          "brent_inr": 0.9925,
+          "nifty50": 0.0199,
+          "nifty500": 0.0294
+        },
+        "usd_inr": {
+          "brent_usd": 0.119,
+          "usd_inr": 1.0,
+          "brent_inr": 0.2393,
+          "nifty50": -0.3464,
+          "nifty500": -0.3329
+        },
+        "brent_inr": {
+          "brent_usd": 0.9925,
+          "usd_inr": 0.2393,
+          "brent_inr": 1.0,
+          "nifty50": -0.0241,
+          "nifty500": -0.013
+        },
+        "nifty50": {
+          "brent_usd": 0.0199,
+          "usd_inr": -0.3464,
+          "brent_inr": -0.0241,
+          "nifty50": 1.0,
+          "nifty500": 0.975
+        },
+        "nifty500": {
+          "brent_usd": 0.0294,
+          "usd_inr": -0.3329,
+          "brent_inr": -0.013,
+          "nifty50": 0.975,
+          "nifty500": 1.0
+        }
+      },
+      "spearman": {
+        "brent_usd": {
+          "brent_usd": 1.0,
+          "usd_inr": 0.0855,
+          "brent_inr": 0.9875,
+          "nifty50": 0.0219,
+          "nifty500": 0.0201
+        },
+        "usd_inr": {
+          "brent_usd": 0.0855,
+          "usd_inr": 1.0,
+          "brent_inr": 0.2161,
+          "nifty50": -0.3288,
+          "nifty500": -0.3322
+        },
+        "brent_inr": {
+          "brent_usd": 0.9875,
+          "usd_inr": 0.2161,
+          "brent_inr": 1.0,
+          "nifty50": -0.0231,
+          "nifty500": -0.0252
+        },
+        "nifty50": {
+          "brent_usd": 0.0219,
+          "usd_inr": -0.3288,
+          "brent_inr": -0.0231,
+          "nifty50": 1.0,
+          "nifty500": 0.9667
+        },
+        "nifty500": {
+          "brent_usd": 0.0201,
+          "usd_inr": -0.3322,
+          "brent_inr": -0.0252,
+          "nifty50": 0.9667,
+          "nifty500": 1.0
+        }
+      },
+      "log_pearson": {
+        "brent_usd": {
+          "brent_usd": 1.0,
+          "usd_inr": 0.1087,
+          "brent_inr": 0.9925,
+          "nifty50": 0.0418,
+          "nifty500": 0.0507
+        },
+        "usd_inr": {
+          "brent_usd": 0.1087,
+          "usd_inr": 1.0,
+          "brent_inr": 0.2297,
+          "nifty50": -0.3455,
+          "nifty500": -0.3314
+        },
+        "brent_inr": {
+          "brent_usd": 0.9925,
+          "usd_inr": 0.2297,
+          "brent_inr": 1.0,
+          "nifty50": -0.0016,
+          "nifty500": 0.0087
+        },
+        "nifty50": {
+          "brent_usd": 0.0418,
+          "usd_inr": -0.3455,
+          "brent_inr": -0.0016,
+          "nifty50": 1.0,
+          "nifty500": 0.9752
+        },
+        "nifty500": {
+          "brent_usd": 0.0507,
+          "usd_inr": -0.3314,
+          "brent_inr": 0.0087,
+          "nifty50": 0.9752,
+          "nifty500": 1.0
+        }
+      },
+      "p_values": {
+        "brent_usd": {
+          "brent_usd": 0.0,
+          "usd_inr": 0.004794,
+          "brent_inr": 0.0,
+          "nifty50": 0.639023,
+          "nifty500": 0.487993
+        },
+        "usd_inr": {
+          "brent_usd": 0.004794,
+          "usd_inr": 0.0,
+          "brent_inr": 0.0,
+          "nifty50": 0.0,
+          "nifty500": 0.0
+        },
+        "brent_inr": {
+          "brent_usd": 0.0,
+          "usd_inr": 0.0,
+          "brent_inr": 0.0,
+          "nifty50": 0.569091,
+          "nifty500": 0.75959
+        },
+        "nifty50": {
+          "brent_usd": 0.639023,
+          "usd_inr": 0.0,
+          "brent_inr": 0.569091,
+          "nifty50": 0.0,
+          "nifty500": 0.0
+        },
+        "nifty500": {
+          "brent_usd": 0.487993,
+          "usd_inr": 0.0,
+          "brent_inr": 0.75959,
+          "nifty50": 0.0,
+          "nifty500": 0.0
+        }
+      }
+    },
+    "monthly": {
+      "n_obs": 129,
+      "pearson": {
+        "brent_usd": {
+          "brent_usd": 1.0,
+          "usd_inr": 0.1221,
+          "brent_inr": 0.9941,
+          "nifty50": 0.14,
+          "nifty500": 0.132
+        },
+        "usd_inr": {
+          "brent_usd": 0.1221,
+          "usd_inr": 1.0,
+          "brent_inr": 0.2271,
+          "nifty50": -0.5187,
+          "nifty500": -0.5076
+        },
+        "brent_inr": {
+          "brent_usd": 0.9941,
+          "usd_inr": 0.2271,
+          "brent_inr": 1.0,
+          "nifty50": 0.0825,
+          "nifty500": 0.0758
+        },
+        "nifty50": {
+          "brent_usd": 0.14,
+          "usd_inr": -0.5187,
+          "brent_inr": 0.0825,
+          "nifty50": 1.0,
+          "nifty500": 0.9777
+        },
+        "nifty500": {
+          "brent_usd": 0.132,
+          "usd_inr": -0.5076,
+          "brent_inr": 0.0758,
+          "nifty50": 0.9777,
+          "nifty500": 1.0
+        }
+      },
+      "spearman": {
+        "brent_usd": {
+          "brent_usd": 1.0,
+          "usd_inr": 0.1179,
+          "brent_inr": 0.9888,
+          "nifty50": 0.0642,
+          "nifty500": 0.0249
+        },
+        "usd_inr": {
+          "brent_usd": 0.1179,
+          "usd_inr": 1.0,
+          "brent_inr": 0.234,
+          "nifty50": -0.4522,
+          "nifty500": -0.4559
+        },
+        "brent_inr": {
+          "brent_usd": 0.9888,
+          "usd_inr": 0.234,
+          "brent_inr": 1.0,
+          "nifty50": 0.0111,
+          "nifty500": -0.03
+        },
+        "nifty50": {
+          "brent_usd": 0.0642,
+          "usd_inr": -0.4522,
+          "brent_inr": 0.0111,
+          "nifty50": 1.0,
+          "nifty500": 0.9653
+        },
+        "nifty500": {
+          "brent_usd": 0.0249,
+          "usd_inr": -0.4559,
+          "brent_inr": -0.03,
+          "nifty50": 0.9653,
+          "nifty500": 1.0
+        }
+      },
+      "log_pearson": {
+        "brent_usd": {
+          "brent_usd": 1.0,
+          "usd_inr": 0.0552,
+          "brent_inr": 0.994,
+          "nifty50": 0.2527,
+          "nifty500": 0.2452
+        },
+        "usd_inr": {
+          "brent_usd": 0.0552,
+          "usd_inr": 1.0,
+          "brent_inr": 0.1638,
+          "nifty50": -0.5213,
+          "nifty500": -0.5106
+        },
+        "brent_inr": {
+          "brent_usd": 0.994,
+          "usd_inr": 0.1638,
+          "brent_inr": 1.0,
+          "nifty50": 0.1927,
+          "nifty500": 0.1865
+        },
+        "nifty50": {
+          "brent_usd": 0.2527,
+          "usd_inr": -0.5213,
+          "brent_inr": 0.1927,
+          "nifty50": 1.0,
+          "nifty500": 0.979
+        },
+        "nifty500": {
+          "brent_usd": 0.2452,
+          "usd_inr": -0.5106,
+          "brent_inr": 0.1865,
+          "nifty50": 0.979,
+          "nifty500": 1.0
+        }
+      },
+      "p_values": {
+        "brent_usd": {
+          "brent_usd": 0.0,
+          "usd_inr": 0.167921,
+          "brent_inr": 0.0,
+          "nifty50": 0.113627,
+          "nifty500": 0.135861
+        },
+        "usd_inr": {
+          "brent_usd": 0.167921,
+          "usd_inr": 0.0,
+          "brent_inr": 0.00966,
+          "nifty50": 0.0,
+          "nifty500": 0.0
+        },
+        "brent_inr": {
+          "brent_usd": 0.0,
+          "usd_inr": 0.00966,
+          "brent_inr": 0.0,
+          "nifty50": 0.35243,
+          "nifty500": 0.393142
+        },
+        "nifty50": {
+          "brent_usd": 0.113627,
+          "usd_inr": 0.0,
+          "brent_inr": 0.35243,
+          "nifty50": 0.0,
+          "nifty500": 0.0
+        },
+        "nifty500": {
+          "brent_usd": 0.135861,
+          "usd_inr": 0.0,
+          "brent_inr": 0.393142,
+          "nifty50": 0.0,
+          "nifty500": 0.0
+        }
+      }
+    },
+    "annual": {
+      "n_obs": 10,
+      "pearson": {
+        "brent_usd": {
+          "brent_usd": 1.0,
+          "usd_inr": -0.271,
+          "brent_inr": 0.9807,
+          "nifty50": 0.1741,
+          "nifty500": 0.2592
+        },
+        "usd_inr": {
+          "brent_usd": -0.271,
+          "usd_inr": 1.0,
+          "brent_inr": -0.0793,
+          "nifty50": -0.7677,
+          "nifty500": -0.8026
+        },
+        "brent_inr": {
+          "brent_usd": 0.9807,
+          "usd_inr": -0.0793,
+          "brent_inr": 1.0,
+          "nifty50": 0.0246,
+          "nifty500": 0.1088
+        },
+        "nifty50": {
+          "brent_usd": 0.1741,
+          "usd_inr": -0.7677,
+          "brent_inr": 0.0246,
+          "nifty50": 1.0,
+          "nifty500": 0.9521
+        },
+        "nifty500": {
+          "brent_usd": 0.2592,
+          "usd_inr": -0.8026,
+          "brent_inr": 0.1088,
+          "nifty50": 0.9521,
+          "nifty500": 1.0
+        }
+      },
+      "spearman": {
+        "brent_usd": {
+          "brent_usd": 1.0,
+          "usd_inr": -0.3576,
+          "brent_inr": 0.9758,
+          "nifty50": 0.1273,
+          "nifty500": 0.2
+        },
+        "usd_inr": {
+          "brent_usd": -0.3576,
+          "usd_inr": 1.0,
+          "brent_inr": -0.2364,
+          "nifty50": -0.8303,
+          "nifty500": -0.8424
+        },
+        "brent_inr": {
+          "brent_usd": 0.9758,
+          "usd_inr": -0.2364,
+          "brent_inr": 1.0,
+          "nifty50": 0.0061,
+          "nifty500": 0.0788
+        },
+        "nifty50": {
+          "brent_usd": 0.1273,
+          "usd_inr": -0.8303,
+          "brent_inr": 0.0061,
+          "nifty50": 1.0,
+          "nifty500": 0.9515
+        },
+        "nifty500": {
+          "brent_usd": 0.2,
+          "usd_inr": -0.8424,
+          "brent_inr": 0.0788,
+          "nifty50": 0.9515,
+          "nifty500": 1.0
+        }
+      },
+      "log_pearson": {
+        "brent_usd": {
+          "brent_usd": 1.0,
+          "usd_inr": -0.2769,
+          "brent_inr": 0.9805,
+          "nifty50": 0.1473,
+          "nifty500": 0.2477
+        },
+        "usd_inr": {
+          "brent_usd": -0.2769,
+          "usd_inr": 1.0,
+          "brent_inr": -0.0827,
+          "nifty50": -0.7622,
+          "nifty500": -0.803
+        },
+        "brent_inr": {
+          "brent_usd": 0.9805,
+          "usd_inr": -0.0827,
+          "brent_inr": 1.0,
+          "nifty50": -0.0031,
+          "nifty500": 0.0927
+        },
+        "nifty50": {
+          "brent_usd": 0.1473,
+          "usd_inr": -0.7622,
+          "brent_inr": -0.0031,
+          "nifty50": 1.0,
+          "nifty500": 0.9451
+        },
+        "nifty500": {
+          "brent_usd": 0.2477,
+          "usd_inr": -0.803,
+          "brent_inr": 0.0927,
+          "nifty50": 0.9451,
+          "nifty500": 1.0
+        }
+      },
+      "p_values": {
+        "brent_usd": {
+          "brent_usd": 0.0,
+          "usd_inr": 0.448917,
+          "brent_inr": 1e-06,
+          "nifty50": 0.630488,
+          "nifty500": 0.469547
+        },
+        "usd_inr": {
+          "brent_usd": 0.448917,
+          "usd_inr": 0.0,
+          "brent_inr": 0.827655,
+          "nifty50": 0.009522,
+          "nifty500": 0.0052
+        },
+        "brent_inr": {
+          "brent_usd": 1e-06,
+          "usd_inr": 0.827655,
+          "brent_inr": 0.0,
+          "nifty50": 0.94619,
+          "nifty500": 0.764755
+        },
+        "nifty50": {
+          "brent_usd": 0.630488,
+          "usd_inr": 0.009522,
+          "brent_inr": 0.94619,
+          "nifty50": 0.0,
+          "nifty500": 2.2e-05
+        },
+        "nifty500": {
+          "brent_usd": 0.469547,
+          "usd_inr": 0.0052,
+          "brent_inr": 0.764755,
+          "nifty50": 2.2e-05,
+          "nifty500": 0.0
+        }
+      }
+    }
+  },
+  "rolling": {
+    "pair_stats": {
+      "brent_usd__vs__nifty50": {
+        "label": "Brent (USD) vs Nifty 50",
+        "latest_60d": -0.1085,
+        "mean_60d": 0.0538,
+        "std_60d": 0.1923,
+        "min_60d": -0.5264,
+        "min_60d_date": "2026-06-24",
+        "max_60d": 0.7106,
+        "max_60d_date": "2020-03-18",
+        "pct_negative_60d": 36.7,
+        "latest_180d": -0.2528,
+        "mean_180d": 0.0394
+      },
+      "brent_usd__vs__nifty500": {
+        "label": "Brent (USD) vs Nifty 500",
+        "latest_60d": -0.2035,
+        "mean_60d": 0.0468,
+        "std_60d": 0.2039,
+        "min_60d": -0.5696,
+        "min_60d_date": "2026-06-25",
+        "max_60d": 0.7069,
+        "max_60d_date": "2020-03-18",
+        "pct_negative_60d": 38.9,
+        "latest_180d": -0.3097,
+        "mean_180d": 0.0353
+      },
+      "brent_inr__vs__nifty50": {
+        "label": "Brent (INR) vs Nifty 50",
+        "latest_60d": -0.1022,
+        "mean_60d": 0.0316,
+        "std_60d": 0.1917,
+        "min_60d": -0.5386,
+        "min_60d_date": "2026-06-25",
+        "max_60d": 0.7067,
+        "max_60d_date": "2020-03-18",
+        "pct_negative_60d": 40.6,
+        "latest_180d": -0.2657,
+        "mean_180d": 0.0176
+      },
+      "brent_inr__vs__nifty500": {
+        "label": "Brent (INR) vs Nifty 500",
+        "latest_60d": -0.2005,
+        "mean_60d": 0.0259,
+        "std_60d": 0.2025,
+        "min_60d": -0.5813,
+        "min_60d_date": "2026-06-25",
+        "max_60d": 0.7023,
+        "max_60d_date": "2020-03-18",
+        "pct_negative_60d": 41.5,
+        "latest_180d": -0.3237,
+        "mean_180d": 0.0146
+      },
+      "usd_inr__vs__nifty50": {
+        "label": "USD/INR vs Nifty 50",
+        "latest_60d": 0.0459,
+        "mean_60d": -0.1329,
+        "std_60d": 0.1468,
+        "min_60d": -0.5381,
+        "min_60d_date": "2026-03-24",
+        "max_60d": 0.4786,
+        "max_60d_date": "2024-08-28",
+        "pct_negative_60d": 87.1,
+        "latest_180d": -0.1301,
+        "mean_180d": -0.1288
+      },
+      "usd_inr__vs__nifty500": {
+        "label": "USD/INR vs Nifty 500",
+        "latest_60d": 0.0139,
+        "mean_60d": -0.1297,
+        "std_60d": 0.1473,
+        "min_60d": -0.5402,
+        "min_60d_date": "2021-08-30",
+        "max_60d": 0.4605,
+        "max_60d_date": "2024-08-28",
+        "pct_negative_60d": 86.3,
+        "latest_180d": -0.1479,
+        "mean_180d": -0.1245
+      },
+      "brent_usd__vs__usd_inr": {
+        "label": "Brent (USD) vs USD/INR",
+        "latest_60d": 0.0031,
+        "mean_60d": -0.0021,
+        "std_60d": 0.1433,
+        "min_60d": -0.4563,
+        "min_60d_date": "2023-02-03",
+        "max_60d": 0.513,
+        "max_60d_date": "2020-04-20",
+        "pct_negative_60d": 50.2,
+        "latest_180d": 0.0653,
+        "mean_180d": 0.0156
+      }
+    },
+    "anomalies": [
+      {
+        "date": "2018-02-01",
+        "corr_60d_brent_inr_n500": 0.4699,
+        "z_score": 2.19,
+        "direction": "Positive Spike"
+      },
+      {
+        "date": "2020-03-18",
+        "corr_60d_brent_inr_n500": 0.7023,
+        "z_score": 3.34,
+        "direction": "Positive Spike"
+      },
+      {
+        "date": "2021-11-29",
+        "corr_60d_brent_inr_n500": 0.5569,
+        "z_score": 2.62,
+        "direction": "Positive Spike"
+      },
+      {
+        "date": "2024-12-10",
+        "corr_60d_brent_inr_n500": -0.4807,
+        "z_score": -2.5,
+        "direction": "Deep Negative Spike"
+      },
+      {
+        "date": "2026-06-25",
+        "corr_60d_brent_inr_n500": -0.5813,
+        "z_score": -3.0,
+        "direction": "Deep Negative Spike"
+      },
+      {
+        "date": "2026-11-04",
+        "corr_60d_brent_inr_n500": -0.4795,
+        "z_score": -2.5,
+        "direction": "Deep Negative Spike"
+      }
+    ],
+    "macro_events": [
+      {
+        "date": "2016-11-08",
+        "requested_date": "2016-11-08",
+        "title": "India Demonetization",
+        "description": "Domestic liquidity shock; Nifty fell while crude/INR remained range-bound",
+        "brent_usd": 46.04,
+        "usd_inr": 66.74,
+        "corr_60d_brent_inr_n500": 0.152,
+        "corr_60d_brent_usd_n50": 0.168,
+        "corr_60d_usd_inr_n50": -0.205
+      },
+      {
+        "date": "2018-10-04",
+        "requested_date": "2018-10-04",
+        "title": "Brent $85 Spike & IL&FS Stress",
+        "description": "Brent peaked near $86/bbl + rupee hit record lows, driving sharp INR-crude equity pressure",
+        "brent_usd": 84.58,
+        "usd_inr": 73.85,
+        "corr_60d_brent_inr_n500": -0.058,
+        "corr_60d_brent_usd_n50": -0.004,
+        "corr_60d_usd_inr_n50": -0.219
+      },
+      {
+        "date": "2020-03-23",
+        "requested_date": "2020-03-23",
+        "title": "COVID-19 Global Lockdown",
+        "description": "Simultaneous equity crash, rupee depreciation & historic oil collapse",
+        "brent_usd": 27.03,
+        "usd_inr": 75.62,
+        "corr_60d_brent_inr_n500": 0.352,
+        "corr_60d_brent_usd_n50": 0.382,
+        "corr_60d_usd_inr_n50": 0.039
+      },
+      {
+        "date": "2021-10-19",
+        "requested_date": "2021-10-19",
+        "title": "Post-COVID Reflation & Energy Crunch",
+        "description": "Supply bottlenecks pushed crude up while Indian equities peaked after liquidity rally",
+        "brent_usd": 85.08,
+        "usd_inr": 75.24,
+        "corr_60d_brent_inr_n500": 0.26,
+        "corr_60d_brent_usd_n50": 0.239,
+        "corr_60d_usd_inr_n50": -0.199
+      },
+      {
+        "date": "2022-03-08",
+        "requested_date": "2022-03-08",
+        "title": "Russia-Ukraine War Oil Shock",
+        "description": "Brent spiked >$125/bbl; strong negative crude-to-Nifty correlation surge",
+        "brent_usd": 127.98,
+        "usd_inr": 77.08,
+        "corr_60d_brent_inr_n500": -0.138,
+        "corr_60d_brent_usd_n50": -0.188,
+        "corr_60d_usd_inr_n50": 0.003
+      },
+      {
+        "date": "2022-10-19",
+        "requested_date": "2022-10-19",
+        "title": "Fed Tightening & RBI FX Intervention",
+        "description": "USD/INR crossed 83; aggressive RBI dollar sales dampened rupee volatility",
+        "brent_usd": 92.41,
+        "usd_inr": 82.29,
+        "corr_60d_brent_inr_n500": -0.032,
+        "corr_60d_brent_usd_n50": 0.015,
+        "corr_60d_usd_inr_n50": -0.308
+      },
+      {
+        "date": "2023-10-09",
+        "requested_date": "2023-10-09",
+        "title": "Middle East / Red Sea Escalation",
+        "description": "Geopolitical crude spikes briefly weighed on Indian equities before domestic flows dominated",
+        "brent_usd": 88.15,
+        "usd_inr": 83.12,
+        "corr_60d_brent_inr_n500": 0.012,
+        "corr_60d_brent_usd_n50": -0.006,
+        "corr_60d_usd_inr_n50": -0.028
+      },
+      {
+        "date": "2024-06-04",
+        "requested_date": "2024-06-04",
+        "title": "India Election Volatility & Oil Pullback",
+        "description": "Domestic political shock drove short-term equity vol independent of crude",
+        "brent_usd": 77.52,
+        "usd_inr": 83.09,
+        "corr_60d_brent_inr_n500": -0.068,
+        "corr_60d_brent_usd_n50": -0.074,
+        "corr_60d_usd_inr_n50": 0.197
+      },
+      {
+        "date": "2025-04-07",
+        "requested_date": "2025-04-07",
+        "title": "Global Tariff Shock & Oil Selloff",
+        "description": "Risk-off equity selloff coincided with falling oil demand expectations (positive corr flip)",
+        "brent_usd": 64.21,
+        "usd_inr": 85.53,
+        "corr_60d_brent_inr_n500": 0.108,
+        "corr_60d_brent_usd_n50": 0.194,
+        "corr_60d_usd_inr_n50": 0.016
+      }
+    ]
+  },
+  "lead_lag": {
+    "daily_lags": {
+      "brent_usd__vs__nifty50": [
+        {
+          "lag": -20,
+          "corr": 0.0626
+        },
+        {
+          "lag": -19,
+          "corr": -0.006
+        },
+        {
+          "lag": -18,
+          "corr": -0.0369
+        },
+        {
+          "lag": -17,
+          "corr": 0.0302
+        },
+        {
+          "lag": -16,
+          "corr": 0.0692
+        },
+        {
+          "lag": -15,
+          "corr": -0.0651
+        },
+        {
+          "lag": -14,
+          "corr": 0.0045
+        },
+        {
+          "lag": -13,
+          "corr": -0.0055
+        },
+        {
+          "lag": -12,
+          "corr": -0.0056
+        },
+        {
+          "lag": -11,
+          "corr": -0.0554
+        },
+        {
+          "lag": -10,
+          "corr": -0.0197
+        },
+        {
+          "lag": -9,
+          "corr": 0.0775
+        },
+        {
+          "lag": -8,
+          "corr": -0.0598
+        },
+        {
+          "lag": -7,
+          "corr": -0.0162
+        },
+        {
+          "lag": -6,
+          "corr": 0.0662
+        },
+        {
+          "lag": -5,
+          "corr": 0.0531
+        },
+        {
+          "lag": -4,
+          "corr": 0.05
+        },
+        {
+          "lag": -3,
+          "corr": -0.0652
+        },
+        {
+          "lag": -2,
+          "corr": 0.0123
+        },
+        {
+          "lag": -1,
+          "corr": -0.0021
+        },
+        {
+          "lag": 0,
+          "corr": 0.0494
+        },
+        {
+          "lag": 1,
+          "corr": 0.0638
+        },
+        {
+          "lag": 2,
+          "corr": -0.038
+        },
+        {
+          "lag": 3,
+          "corr": 0.0546
+        },
+        {
+          "lag": 4,
+          "corr": 0.0379
+        },
+        {
+          "lag": 5,
+          "corr": 0.0201
+        },
+        {
+          "lag": 6,
+          "corr": -0.042
+        },
+        {
+          "lag": 7,
+          "corr": -0.0014
+        },
+        {
+          "lag": 8,
+          "corr": 0.0172
+        },
+        {
+          "lag": 9,
+          "corr": 0.016
+        },
+        {
+          "lag": 10,
+          "corr": 0.0338
+        },
+        {
+          "lag": 11,
+          "corr": -0.0083
+        },
+        {
+          "lag": 12,
+          "corr": -0.0118
+        },
+        {
+          "lag": 13,
+          "corr": -0.0083
+        },
+        {
+          "lag": 14,
+          "corr": -0.0058
+        },
+        {
+          "lag": 15,
+          "corr": 0.0283
+        },
+        {
+          "lag": 16,
+          "corr": 0.0387
+        },
+        {
+          "lag": 17,
+          "corr": 0.0079
+        },
+        {
+          "lag": 18,
+          "corr": -0.0565
+        },
+        {
+          "lag": 19,
+          "corr": -0.0075
+        },
+        {
+          "lag": 20,
+          "corr": 0.0207
+        }
+      ],
+      "brent_usd__vs__nifty500": [
+        {
+          "lag": -20,
+          "corr": 0.0605
+        },
+        {
+          "lag": -19,
+          "corr": -0.0004
+        },
+        {
+          "lag": -18,
+          "corr": -0.0344
+        },
+        {
+          "lag": -17,
+          "corr": 0.029
+        },
+        {
+          "lag": -16,
+          "corr": 0.0677
+        },
+        {
+          "lag": -15,
+          "corr": -0.0492
+        },
+        {
+          "lag": -14,
+          "corr": -0.0002
+        },
+        {
+          "lag": -13,
+          "corr": 0.0012
+        },
+        {
+          "lag": -12,
+          "corr": -0.0067
+        },
+        {
+          "lag": -11,
+          "corr": -0.0504
+        },
+        {
+          "lag": -10,
+          "corr": -0.0227
+        },
+        {
+          "lag": -9,
+          "corr": 0.0689
+        },
+        {
+          "lag": -8,
+          "corr": -0.0514
+        },
+        {
+          "lag": -7,
+          "corr": -0.0158
+        },
+        {
+          "lag": -6,
+          "corr": 0.0586
+        },
+        {
+          "lag": -5,
+          "corr": 0.0525
+        },
+        {
+          "lag": -4,
+          "corr": 0.046
+        },
+        {
+          "lag": -3,
+          "corr": -0.0603
+        },
+        {
+          "lag": -2,
+          "corr": 0.0185
+        },
+        {
+          "lag": -1,
+          "corr": 0.001
+        },
+        {
+          "lag": 0,
+          "corr": 0.0401
+        },
+        {
+          "lag": 1,
+          "corr": 0.0579
+        },
+        {
+          "lag": 2,
+          "corr": -0.0271
+        },
+        {
+          "lag": 3,
+          "corr": 0.0573
+        },
+        {
+          "lag": 4,
+          "corr": 0.0382
+        },
+        {
+          "lag": 5,
+          "corr": 0.0255
+        },
+        {
+          "lag": 6,
+          "corr": -0.0407
+        },
+        {
+          "lag": 7,
+          "corr": 0.0028
+        },
+        {
+          "lag": 8,
+          "corr": 0.0148
+        },
+        {
+          "lag": 9,
+          "corr": 0.0181
+        },
+        {
+          "lag": 10,
+          "corr": 0.0271
+        },
+        {
+          "lag": 11,
+          "corr": -0.0081
+        },
+        {
+          "lag": 12,
+          "corr": -0.0027
+        },
+        {
+          "lag": 13,
+          "corr": -0.0025
+        },
+        {
+          "lag": 14,
+          "corr": -0.0094
+        },
+        {
+          "lag": 15,
+          "corr": 0.0243
+        },
+        {
+          "lag": 16,
+          "corr": 0.0272
+        },
+        {
+          "lag": 17,
+          "corr": 0.0031
+        },
+        {
+          "lag": 18,
+          "corr": -0.0519
+        },
+        {
+          "lag": 19,
+          "corr": -0.0121
+        },
+        {
+          "lag": 20,
+          "corr": 0.0241
+        }
+      ],
+      "brent_inr__vs__nifty50": [
+        {
+          "lag": -20,
+          "corr": 0.0625
+        },
+        {
+          "lag": -19,
+          "corr": -0.0057
+        },
+        {
+          "lag": -18,
+          "corr": -0.0356
+        },
+        {
+          "lag": -17,
+          "corr": 0.0199
+        },
+        {
+          "lag": -16,
+          "corr": 0.0734
+        },
+        {
+          "lag": -15,
+          "corr": -0.0686
+        },
+        {
+          "lag": -14,
+          "corr": 0.0044
+        },
+        {
+          "lag": -13,
+          "corr": -0.009
+        },
+        {
+          "lag": -12,
+          "corr": -0.0066
+        },
+        {
+          "lag": -11,
+          "corr": -0.0465
+        },
+        {
+          "lag": -10,
+          "corr": -0.0247
+        },
+        {
+          "lag": -9,
+          "corr": 0.074
+        },
+        {
+          "lag": -8,
+          "corr": -0.0628
+        },
+        {
+          "lag": -7,
+          "corr": -0.0187
+        },
+        {
+          "lag": -6,
+          "corr": 0.0714
+        },
+        {
+          "lag": -5,
+          "corr": 0.0416
+        },
+        {
+          "lag": -4,
+          "corr": 0.0502
+        },
+        {
+          "lag": -3,
+          "corr": -0.0681
+        },
+        {
+          "lag": -2,
+          "corr": 0.0117
+        },
+        {
+          "lag": -1,
+          "corr": -0.0323
+        },
+        {
+          "lag": 0,
+          "corr": 0.028
+        },
+        {
+          "lag": 1,
+          "corr": 0.074
+        },
+        {
+          "lag": 2,
+          "corr": -0.0454
+        },
+        {
+          "lag": 3,
+          "corr": 0.0596
+        },
+        {
+          "lag": 4,
+          "corr": 0.0349
+        },
+        {
+          "lag": 5,
+          "corr": 0.0214
+        },
+        {
+          "lag": 6,
+          "corr": -0.0445
+        },
+        {
+          "lag": 7,
+          "corr": -0.0016
+        },
+        {
+          "lag": 8,
+          "corr": 0.0148
+        },
+        {
+          "lag": 9,
+          "corr": 0.0135
+        },
+        {
+          "lag": 10,
+          "corr": 0.039
+        },
+        {
+          "lag": 11,
+          "corr": -0.014
+        },
+        {
+          "lag": 12,
+          "corr": -0.017
+        },
+        {
+          "lag": 13,
+          "corr": -0.0053
+        },
+        {
+          "lag": 14,
+          "corr": -0.0078
+        },
+        {
+          "lag": 15,
+          "corr": 0.0296
+        },
+        {
+          "lag": 16,
+          "corr": 0.0376
+        },
+        {
+          "lag": 17,
+          "corr": 0.0084
+        },
+        {
+          "lag": 18,
+          "corr": -0.0592
+        },
+        {
+          "lag": 19,
+          "corr": -0.0089
+        },
+        {
+          "lag": 20,
+          "corr": 0.0219
+        }
+      ],
+      "brent_inr__vs__nifty500": [
+        {
+          "lag": -20,
+          "corr": 0.06
+        },
+        {
+          "lag": -19,
+          "corr": -0.0005
+        },
+        {
+          "lag": -18,
+          "corr": -0.0335
+        },
+        {
+          "lag": -17,
+          "corr": 0.019
+        },
+        {
+          "lag": -16,
+          "corr": 0.0719
+        },
+        {
+          "lag": -15,
+          "corr": -0.0518
+        },
+        {
+          "lag": -14,
+          "corr": -0.0009
+        },
+        {
+          "lag": -13,
+          "corr": -0.0018
+        },
+        {
+          "lag": -12,
+          "corr": -0.008
+        },
+        {
+          "lag": -11,
+          "corr": -0.0419
+        },
+        {
+          "lag": -10,
+          "corr": -0.0267
+        },
+        {
+          "lag": -9,
+          "corr": 0.0654
+        },
+        {
+          "lag": -8,
+          "corr": -0.056
+        },
+        {
+          "lag": -7,
+          "corr": -0.0184
+        },
+        {
+          "lag": -6,
+          "corr": 0.0629
+        },
+        {
+          "lag": -5,
+          "corr": 0.0411
+        },
+        {
+          "lag": -4,
+          "corr": 0.046
+        },
+        {
+          "lag": -3,
+          "corr": -0.0634
+        },
+        {
+          "lag": -2,
+          "corr": 0.0175
+        },
+        {
+          "lag": -1,
+          "corr": -0.0289
+        },
+        {
+          "lag": 0,
+          "corr": 0.0195
+        },
+        {
+          "lag": 1,
+          "corr": 0.0668
+        },
+        {
+          "lag": 2,
+          "corr": -0.0344
+        },
+        {
+          "lag": 3,
+          "corr": 0.0619
+        },
+        {
+          "lag": 4,
+          "corr": 0.035
+        },
+        {
+          "lag": 5,
+          "corr": 0.0273
+        },
+        {
+          "lag": 6,
+          "corr": -0.0435
+        },
+        {
+          "lag": 7,
+          "corr": 0.0026
+        },
+        {
+          "lag": 8,
+          "corr": 0.0111
+        },
+        {
+          "lag": 9,
+          "corr": 0.0156
+        },
+        {
+          "lag": 10,
+          "corr": 0.0312
+        },
+        {
+          "lag": 11,
+          "corr": -0.0134
+        },
+        {
+          "lag": 12,
+          "corr": -0.0084
+        },
+        {
+          "lag": 13,
+          "corr": 0.0
+        },
+        {
+          "lag": 14,
+          "corr": -0.0112
+        },
+        {
+          "lag": 15,
+          "corr": 0.025
+        },
+        {
+          "lag": 16,
+          "corr": 0.0267
+        },
+        {
+          "lag": 17,
+          "corr": 0.0039
+        },
+        {
+          "lag": 18,
+          "corr": -0.0548
+        },
+        {
+          "lag": 19,
+          "corr": -0.0137
+        },
+        {
+          "lag": 20,
+          "corr": 0.0253
+        }
+      ],
+      "usd_inr__vs__nifty50": [
+        {
+          "lag": -20,
+          "corr": 0.01
+        },
+        {
+          "lag": -19,
+          "corr": 0.0004
+        },
+        {
+          "lag": -18,
+          "corr": 0.0097
+        },
+        {
+          "lag": -17,
+          "corr": -0.0664
+        },
+        {
+          "lag": -16,
+          "corr": 0.0412
+        },
+        {
+          "lag": -15,
+          "corr": -0.0236
+        },
+        {
+          "lag": -14,
+          "corr": -0.003
+        },
+        {
+          "lag": -13,
+          "corr": -0.0157
+        },
+        {
+          "lag": -12,
+          "corr": -0.0056
+        },
+        {
+          "lag": -11,
+          "corr": 0.0601
+        },
+        {
+          "lag": -10,
+          "corr": -0.0373
+        },
+        {
+          "lag": -9,
+          "corr": -0.0141
+        },
+        {
+          "lag": -8,
+          "corr": -0.0162
+        },
+        {
+          "lag": -7,
+          "corr": -0.022
+        },
+        {
+          "lag": -6,
+          "corr": 0.043
+        },
+        {
+          "lag": -5,
+          "corr": -0.0743
+        },
+        {
+          "lag": -4,
+          "corr": 0.0108
+        },
+        {
+          "lag": -3,
+          "corr": -0.0238
+        },
+        {
+          "lag": -2,
+          "corr": -0.0026
+        },
+        {
+          "lag": -1,
+          "corr": -0.2063
+        },
+        {
+          "lag": 0,
+          "corr": -0.1386
+        },
+        {
+          "lag": 1,
+          "corr": 0.0722
+        },
+        {
+          "lag": 2,
+          "corr": -0.0561
+        },
+        {
+          "lag": 3,
+          "corr": 0.0426
+        },
+        {
+          "lag": 4,
+          "corr": -0.0177
+        },
+        {
+          "lag": 5,
+          "corr": 0.0137
+        },
+        {
+          "lag": 6,
+          "corr": -0.026
+        },
+        {
+          "lag": 7,
+          "corr": -0.0046
+        },
+        {
+          "lag": 8,
+          "corr": -0.0159
+        },
+        {
+          "lag": 9,
+          "corr": -0.0128
+        },
+        {
+          "lag": 10,
+          "corr": 0.0417
+        },
+        {
+          "lag": 11,
+          "corr": -0.0458
+        },
+        {
+          "lag": 12,
+          "corr": -0.0368
+        },
+        {
+          "lag": 13,
+          "corr": 0.0207
+        },
+        {
+          "lag": 14,
+          "corr": -0.0181
+        },
+        {
+          "lag": 15,
+          "corr": 0.0131
+        },
+        {
+          "lag": 16,
+          "corr": -0.0054
+        },
+        {
+          "lag": 17,
+          "corr": 0.0103
+        },
+        {
+          "lag": 18,
+          "corr": -0.0274
+        },
+        {
+          "lag": 19,
+          "corr": -0.0106
+        },
+        {
+          "lag": 20,
+          "corr": 0.0116
+        }
+      ],
+      "usd_inr__vs__nifty500": [
+        {
+          "lag": -20,
+          "corr": 0.0069
+        },
+        {
+          "lag": -19,
+          "corr": -0.0018
+        },
+        {
+          "lag": -18,
+          "corr": 0.0063
+        },
+        {
+          "lag": -17,
+          "corr": -0.0643
+        },
+        {
+          "lag": -16,
+          "corr": 0.0414
+        },
+        {
+          "lag": -15,
+          "corr": -0.0151
+        },
+        {
+          "lag": -14,
+          "corr": -0.0064
+        },
+        {
+          "lag": -13,
+          "corr": -0.0116
+        },
+        {
+          "lag": -12,
+          "corr": -0.0083
+        },
+        {
+          "lag": -11,
+          "corr": 0.0586
+        },
+        {
+          "lag": -10,
+          "corr": -0.0301
+        },
+        {
+          "lag": -9,
+          "corr": -0.0154
+        },
+        {
+          "lag": -8,
+          "corr": -0.0264
+        },
+        {
+          "lag": -7,
+          "corr": -0.0215
+        },
+        {
+          "lag": -6,
+          "corr": 0.0364
+        },
+        {
+          "lag": -5,
+          "corr": -0.0737
+        },
+        {
+          "lag": -4,
+          "corr": 0.0093
+        },
+        {
+          "lag": -3,
+          "corr": -0.0259
+        },
+        {
+          "lag": -2,
+          "corr": -0.0044
+        },
+        {
+          "lag": -1,
+          "corr": -0.2053
+        },
+        {
+          "lag": 0,
+          "corr": -0.1354
+        },
+        {
+          "lag": 1,
+          "corr": 0.0631
+        },
+        {
+          "lag": 2,
+          "corr": -0.0542
+        },
+        {
+          "lag": 3,
+          "corr": 0.0417
+        },
+        {
+          "lag": 4,
+          "corr": -0.0189
+        },
+        {
+          "lag": 5,
+          "corr": 0.0171
+        },
+        {
+          "lag": 6,
+          "corr": -0.0277
+        },
+        {
+          "lag": 7,
+          "corr": -0.0032
+        },
+        {
+          "lag": 8,
+          "corr": -0.0253
+        },
+        {
+          "lag": 9,
+          "corr": -0.0125
+        },
+        {
+          "lag": 10,
+          "corr": 0.0334
+        },
+        {
+          "lag": 11,
+          "corr": -0.0428
+        },
+        {
+          "lag": 12,
+          "corr": -0.039
+        },
+        {
+          "lag": 13,
+          "corr": 0.0178
+        },
+        {
+          "lag": 14,
+          "corr": -0.017
+        },
+        {
+          "lag": 15,
+          "corr": 0.008
+        },
+        {
+          "lag": 16,
+          "corr": -0.003
+        },
+        {
+          "lag": 17,
+          "corr": 0.011
+        },
+        {
+          "lag": 18,
+          "corr": -0.0277
+        },
+        {
+          "lag": 19,
+          "corr": -0.0128
+        },
+        {
+          "lag": 20,
+          "corr": 0.0123
+        }
+      ]
+    },
+    "weekly_lags": {
+      "brent_usd__vs__nifty50": [
+        {
+          "lag": -6,
+          "corr": -0.0687
+        },
+        {
+          "lag": -5,
+          "corr": 0.0986
+        },
+        {
+          "lag": -4,
+          "corr": 0.0797
+        },
+        {
+          "lag": -3,
+          "corr": 0.0518
+        },
+        {
+          "lag": -2,
+          "corr": -0.0661
+        },
+        {
+          "lag": -1,
+          "corr": 0.0603
+        },
+        {
+          "lag": 0,
+          "corr": 0.0199
+        },
+        {
+          "lag": 1,
+          "corr": 0.0628
+        },
+        {
+          "lag": 2,
+          "corr": 0.0665
+        },
+        {
+          "lag": 3,
+          "corr": 0.0173
+        },
+        {
+          "lag": 4,
+          "corr": 0.0898
+        },
+        {
+          "lag": 5,
+          "corr": -0.0342
+        },
+        {
+          "lag": 6,
+          "corr": -0.1272
+        }
+      ],
+      "brent_usd__vs__nifty500": [
+        {
+          "lag": -6,
+          "corr": -0.0695
+        },
+        {
+          "lag": -5,
+          "corr": 0.099
+        },
+        {
+          "lag": -4,
+          "corr": 0.0845
+        },
+        {
+          "lag": -3,
+          "corr": 0.0539
+        },
+        {
+          "lag": -2,
+          "corr": -0.0526
+        },
+        {
+          "lag": -1,
+          "corr": 0.0489
+        },
+        {
+          "lag": 0,
+          "corr": 0.0294
+        },
+        {
+          "lag": 1,
+          "corr": 0.0708
+        },
+        {
+          "lag": 2,
+          "corr": 0.067
+        },
+        {
+          "lag": 3,
+          "corr": 0.0041
+        },
+        {
+          "lag": 4,
+          "corr": 0.0784
+        },
+        {
+          "lag": 5,
+          "corr": -0.0198
+        },
+        {
+          "lag": 6,
+          "corr": -0.1205
+        }
+      ],
+      "brent_inr__vs__nifty50": [
+        {
+          "lag": -6,
+          "corr": -0.0619
+        },
+        {
+          "lag": -5,
+          "corr": 0.0956
+        },
+        {
+          "lag": -4,
+          "corr": 0.0768
+        },
+        {
+          "lag": -3,
+          "corr": 0.0492
+        },
+        {
+          "lag": -2,
+          "corr": -0.0851
+        },
+        {
+          "lag": -1,
+          "corr": 0.0568
+        },
+        {
+          "lag": 0,
+          "corr": -0.0241
+        },
+        {
+          "lag": 1,
+          "corr": 0.0648
+        },
+        {
+          "lag": 2,
+          "corr": 0.0632
+        },
+        {
+          "lag": 3,
+          "corr": 0.0002
+        },
+        {
+          "lag": 4,
+          "corr": 0.0971
+        },
+        {
+          "lag": 5,
+          "corr": -0.037
+        },
+        {
+          "lag": 6,
+          "corr": -0.1232
+        }
+      ],
+      "brent_inr__vs__nifty500": [
+        {
+          "lag": -6,
+          "corr": -0.0624
+        },
+        {
+          "lag": -5,
+          "corr": 0.0983
+        },
+        {
+          "lag": -4,
+          "corr": 0.0813
+        },
+        {
+          "lag": -3,
+          "corr": 0.0513
+        },
+        {
+          "lag": -2,
+          "corr": -0.0713
+        },
+        {
+          "lag": -1,
+          "corr": 0.0431
+        },
+        {
+          "lag": 0,
+          "corr": -0.013
+        },
+        {
+          "lag": 1,
+          "corr": 0.071
+        },
+        {
+          "lag": 2,
+          "corr": 0.0626
+        },
+        {
+          "lag": 3,
+          "corr": -0.0127
+        },
+        {
+          "lag": 4,
+          "corr": 0.0856
+        },
+        {
+          "lag": 5,
+          "corr": -0.0226
+        },
+        {
+          "lag": 6,
+          "corr": -0.1162
+        }
+      ],
+      "usd_inr__vs__nifty50": [
+        {
+          "lag": -6,
+          "corr": 0.044
+        },
+        {
+          "lag": -5,
+          "corr": 0.0127
+        },
+        {
+          "lag": -4,
+          "corr": -0.0132
+        },
+        {
+          "lag": -3,
+          "corr": 0.0101
+        },
+        {
+          "lag": -2,
+          "corr": -0.16
+        },
+        {
+          "lag": -1,
+          "corr": -0.0142
+        },
+        {
+          "lag": 0,
+          "corr": -0.3464
+        },
+        {
+          "lag": 1,
+          "corr": -0.0015
+        },
+        {
+          "lag": 2,
+          "corr": -0.0167
+        },
+        {
+          "lag": 3,
+          "corr": -0.1372
+        },
+        {
+          "lag": 4,
+          "corr": 0.0743
+        },
+        {
+          "lag": 5,
+          "corr": -0.0168
+        },
+        {
+          "lag": 6,
+          "corr": 0.0118
+        }
+      ],
+      "usd_inr__vs__nifty500": [
+        {
+          "lag": -6,
+          "corr": 0.0463
+        },
+        {
+          "lag": -5,
+          "corr": 0.0303
+        },
+        {
+          "lag": -4,
+          "corr": -0.0139
+        },
+        {
+          "lag": -3,
+          "corr": 0.0089
+        },
+        {
+          "lag": -2,
+          "corr": -0.1541
+        },
+        {
+          "lag": -1,
+          "corr": -0.0354
+        },
+        {
+          "lag": 0,
+          "corr": -0.3329
+        },
+        {
+          "lag": 1,
+          "corr": -0.0136
+        },
+        {
+          "lag": 2,
+          "corr": -0.0271
+        },
+        {
+          "lag": 3,
+          "corr": -0.1376
+        },
+        {
+          "lag": 4,
+          "corr": 0.0732
+        },
+        {
+          "lag": 5,
+          "corr": -0.0153
+        },
+        {
+          "lag": 6,
+          "corr": 0.014
+        }
+      ]
+    },
+    "granger_causality": {
+      "brent_usd__vs__nifty50": {
+        "x_causes_y_pvals": {
+          "lag_1": 0.00071,
+          "lag_2": 0.0005,
+          "lag_3": 9e-05,
+          "lag_4": 2e-05,
+          "lag_5": 0.00014
+        },
+        "x_causes_y_min_p": 2e-05,
+        "x_causes_y_best_lag": "lag_4",
+        "x_causes_y_sig_5pct": true,
+        "y_causes_x_min_p": 2e-05
+      },
+      "brent_usd__vs__nifty500": {
+        "x_causes_y_pvals": {
+          "lag_1": 0.00281,
+          "lag_2": 0.00386,
+          "lag_3": 0.00038,
+          "lag_4": 0.00011,
+          "lag_5": 0.0005
+        },
+        "x_causes_y_min_p": 0.00011,
+        "x_causes_y_best_lag": "lag_4",
+        "x_causes_y_sig_5pct": true,
+        "y_causes_x_min_p": 5e-05
+      },
+      "brent_inr__vs__nifty50": {
+        "x_causes_y_pvals": {
+          "lag_1": 0.00011,
+          "lag_2": 4e-05,
+          "lag_3": 1e-05,
+          "lag_4": 0.0,
+          "lag_5": 1e-05
+        },
+        "x_causes_y_min_p": 0.0,
+        "x_causes_y_best_lag": "lag_4",
+        "x_causes_y_sig_5pct": true,
+        "y_causes_x_min_p": 0.0
+      },
+      "brent_inr__vs__nifty500": {
+        "x_causes_y_pvals": {
+          "lag_1": 0.00059,
+          "lag_2": 0.00046,
+          "lag_3": 3e-05,
+          "lag_4": 1e-05,
+          "lag_5": 4e-05
+        },
+        "x_causes_y_min_p": 1e-05,
+        "x_causes_y_best_lag": "lag_4",
+        "x_causes_y_sig_5pct": true,
+        "y_causes_x_min_p": 1e-05
+      },
+      "usd_inr__vs__nifty50": {
+        "x_causes_y_pvals": {
+          "lag_1": 0.00057,
+          "lag_2": 0.00013,
+          "lag_3": 0.00011,
+          "lag_4": 0.00025,
+          "lag_5": 0.00034
+        },
+        "x_causes_y_min_p": 0.00011,
+        "x_causes_y_best_lag": "lag_3",
+        "x_causes_y_sig_5pct": true,
+        "y_causes_x_min_p": 0.0
+      },
+      "usd_inr__vs__nifty500": {
+        "x_causes_y_pvals": {
+          "lag_1": 0.00129,
+          "lag_2": 0.00023,
+          "lag_3": 0.0002,
+          "lag_4": 0.00035,
+          "lag_5": 0.00048
+        },
+        "x_causes_y_min_p": 0.0002,
+        "x_causes_y_best_lag": "lag_3",
+        "x_causes_y_sig_5pct": true,
+        "y_causes_x_min_p": 0.0
+      }
+    }
+  },
+  "sensitivities": {
+    "daily": {
+      "nifty50": {
+        "vs_brent_usd": {
+          "n_obs": 2630,
+          "r2": 0.00244,
+          "adj_r2": 0.00206,
+          "params": {
+            "const": 0.0005,
+            "brent_usd_ret": 0.01909
+          },
+          "pvalues": {
+            "const": 0.013397,
+            "brent_usd_ret": 0.343247
+          },
+          "tvalues": {
+            "const": 2.473,
+            "brent_usd_ret": 0.948
+          }
+        },
+        "vs_brent_inr": {
+          "n_obs": 2630,
+          "r2": 0.00078,
+          "adj_r2": 0.0004,
+          "params": {
+            "const": 0.0005,
+            "brent_inr_ret": 0.01059
+          },
+          "pvalues": {
+            "const": 0.013498,
+            "brent_inr_ret": 0.600548
+          },
+          "tvalues": {
+            "const": 2.47,
+            "brent_inr_ret": 0.524
+          }
+        },
+        "vs_usd_inr": {
+          "n_obs": 2630,
+          "r2": 0.0192,
+          "adj_r2": 0.01883,
+          "params": {
+            "const": 0.00056,
+            "usd_inr_ret": -0.36523
+          },
+          "pvalues": {
+            "const": 0.0041,
+            "usd_inr_ret": 1.1e-05
+          },
+          "tvalues": {
+            "const": 2.87,
+            "usd_inr_ret": -4.402
+          }
+        },
+        "two_factor_usd_fx": {
+          "n_obs": 2630,
+          "r2": 0.02258,
+          "adj_r2": 0.02184,
+          "params": {
+            "const": 0.00055,
+            "brent_usd_ret": 0.02253,
+            "usd_inr_ret": -0.37484
+          },
+          "pvalues": {
+            "const": 0.005603,
+            "brent_usd_ret": 0.232682,
+            "usd_inr_ret": 4e-06
+          },
+          "tvalues": {
+            "const": 2.77,
+            "brent_usd_ret": 1.193,
+            "usd_inr_ret": -4.604
+          }
+        }
+      },
+      "nifty500": {
+        "vs_brent_usd": {
+          "n_obs": 2630,
+          "r2": 0.00161,
+          "adj_r2": 0.00123,
+          "params": {
+            "const": 0.00054,
+            "brent_usd_ret": 0.01546
+          },
+          "pvalues": {
+            "const": 0.008819,
+            "brent_usd_ret": 0.418804
+          },
+          "tvalues": {
+            "const": 2.619,
+            "brent_usd_ret": 0.808
+          }
+        },
+        "vs_brent_inr": {
+          "n_obs": 2630,
+          "r2": 0.00038,
+          "adj_r2": -0.0,
+          "params": {
+            "const": 0.00055,
+            "brent_inr_ret": 0.00733
+          },
+          "pvalues": {
+            "const": 0.008838,
+            "brent_inr_ret": 0.701166
+          },
+          "tvalues": {
+            "const": 2.618,
+            "brent_inr_ret": 0.384
+          }
+        },
+        "vs_usd_inr": {
+          "n_obs": 2630,
+          "r2": 0.01833,
+          "adj_r2": 0.01795,
+          "params": {
+            "const": 0.0006,
+            "usd_inr_ret": -0.35545
+          },
+          "pvalues": {
+            "const": 0.002746,
+            "usd_inr_ret": 4e-06
+          },
+          "tvalues": {
+            "const": 2.995,
+            "usd_inr_ret": -4.609
+          }
+        },
+        "two_factor_usd_fx": {
+          "n_obs": 2630,
+          "r2": 0.0207,
+          "adj_r2": 0.01995,
+          "params": {
+            "const": 0.00059,
+            "brent_usd_ret": 0.0188,
+            "usd_inr_ret": -0.36347
+          },
+          "pvalues": {
+            "const": 0.003662,
+            "brent_usd_ret": 0.29635,
+            "usd_inr_ret": 2e-06
+          },
+          "tvalues": {
+            "const": 2.906,
+            "brent_usd_ret": 1.044,
+            "usd_inr_ret": -4.805
+          }
+        }
+      }
+    },
+    "weekly": {
+      "nifty50": {
+        "vs_brent_usd": {
+          "n_obs": 560,
+          "r2": 0.00039,
+          "adj_r2": -0.0014,
+          "params": {
+            "const": 0.00237,
+            "brent_usd_ret": 0.00757
+          },
+          "pvalues": {
+            "const": 0.01299,
+            "brent_usd_ret": 0.845336
+          },
+          "tvalues": {
+            "const": 2.484,
+            "brent_usd_ret": 0.195
+          }
+        },
+        "vs_brent_inr": {
+          "n_obs": 560,
+          "r2": 0.00058,
+          "adj_r2": -0.00121,
+          "params": {
+            "const": 0.00242,
+            "brent_inr_ret": -0.00896
+          },
+          "pvalues": {
+            "const": 0.012259,
+            "brent_inr_ret": 0.810191
+          },
+          "tvalues": {
+            "const": 2.505,
+            "brent_inr_ret": -0.24
+          }
+        },
+        "vs_usd_inr": {
+          "n_obs": 560,
+          "r2": 0.11998,
+          "adj_r2": 0.1184,
+          "params": {
+            "const": 0.00302,
+            "usd_inr_ret": -1.05368
+          },
+          "pvalues": {
+            "const": 0.000272,
+            "usd_inr_ret": 0.0
+          },
+          "tvalues": {
+            "const": 3.641,
+            "usd_inr_ret": -7.837
+          }
+        },
+        "two_factor_usd_fx": {
+          "n_obs": 560,
+          "r2": 0.12377,
+          "adj_r2": 0.12062,
+          "params": {
+            "const": 0.00297,
+            "brent_usd_ret": 0.02363,
+            "usd_inr_ret": -1.07612
+          },
+          "pvalues": {
+            "const": 0.000487,
+            "brent_usd_ret": 0.466151,
+            "usd_inr_ret": 0.0
+          },
+          "tvalues": {
+            "const": 3.488,
+            "brent_usd_ret": 0.729,
+            "usd_inr_ret": -7.699
+          }
+        }
+      },
+      "nifty500": {
+        "vs_brent_usd": {
+          "n_obs": 560,
+          "r2": 0.00086,
+          "adj_r2": -0.00093,
+          "params": {
+            "const": 0.00257,
+            "brent_usd_ret": 0.0114
+          },
+          "pvalues": {
+            "const": 0.009302,
+            "brent_usd_ret": 0.765213
+          },
+          "tvalues": {
+            "const": 2.601,
+            "brent_usd_ret": 0.299
+          }
+        },
+        "vs_brent_inr": {
+          "n_obs": 560,
+          "r2": 0.00017,
+          "adj_r2": -0.00162,
+          "params": {
+            "const": 0.00262,
+            "brent_inr_ret": -0.0049
+          },
+          "pvalues": {
+            "const": 0.008904,
+            "brent_inr_ret": 0.89327
+          },
+          "tvalues": {
+            "const": 2.616,
+            "brent_inr_ret": -0.134
+          }
+        },
+        "vs_usd_inr": {
+          "n_obs": 560,
+          "r2": 0.11082,
+          "adj_r2": 0.10922,
+          "params": {
+            "const": 0.00322,
+            "usd_inr_ret": -1.03119
+          },
+          "pvalues": {
+            "const": 0.000182,
+            "usd_inr_ret": 0.0
+          },
+          "tvalues": {
+            "const": 3.743,
+            "usd_inr_ret": -8.034
+          }
+        },
+        "two_factor_usd_fx": {
+          "n_obs": 560,
+          "r2": 0.11564,
+          "adj_r2": 0.11247,
+          "params": {
+            "const": 0.00316,
+            "brent_usd_ret": 0.02718,
+            "usd_inr_ret": -1.05699
+          },
+          "pvalues": {
+            "const": 0.000337,
+            "brent_usd_ret": 0.403098,
+            "usd_inr_ret": 0.0
+          },
+          "tvalues": {
+            "const": 3.585,
+            "brent_usd_ret": 0.836,
+            "usd_inr_ret": -7.762
+          }
+        }
+      }
+    },
+    "monthly": {
+      "nifty50": {
+        "vs_brent_usd": {
+          "n_obs": 129,
+          "r2": 0.01959,
+          "adj_r2": 0.01187,
+          "params": {
+            "const": 0.00979,
+            "brent_usd_ret": 0.05551
+          },
+          "pvalues": {
+            "const": 0.022257,
+            "brent_usd_ret": 0.540917
+          },
+          "tvalues": {
+            "const": 2.286,
+            "brent_usd_ret": 0.611
+          }
+        },
+        "vs_brent_inr": {
+          "n_obs": 129,
+          "r2": 0.00681,
+          "adj_r2": -0.00101,
+          "params": {
+            "const": 0.01001,
+            "brent_inr_ret": 0.03159
+          },
+          "pvalues": {
+            "const": 0.024153,
+            "brent_inr_ret": 0.716704
+          },
+          "tvalues": {
+            "const": 2.255,
+            "brent_inr_ret": 0.363
+          }
+        },
+        "vs_usd_inr": {
+          "n_obs": 129,
+          "r2": 0.26903,
+          "adj_r2": 0.26328,
+          "params": {
+            "const": 0.01518,
+            "usd_inr_ret": -1.766
+          },
+          "pvalues": {
+            "const": 7e-06,
+            "usd_inr_ret": 2e-05
+          },
+          "tvalues": {
+            "const": 4.496,
+            "usd_inr_ret": -4.261
+          }
+        },
+        "two_factor_usd_fx": {
+          "n_obs": 129,
+          "r2": 0.311,
+          "adj_r2": 0.30006,
+          "params": {
+            "const": 0.01433,
+            "brent_usd_ret": 0.08186,
+            "usd_inr_ret": -1.85184
+          },
+          "pvalues": {
+            "const": 1.7e-05,
+            "brent_usd_ret": 0.153862,
+            "usd_inr_ret": 1e-06
+          },
+          "tvalues": {
+            "const": 4.295,
+            "brent_usd_ret": 1.426,
+            "usd_inr_ret": -4.839
+          }
+        }
+      },
+      "nifty500": {
+        "vs_brent_usd": {
+          "n_obs": 129,
+          "r2": 0.01743,
+          "adj_r2": 0.00969,
+          "params": {
+            "const": 0.01079,
+            "brent_usd_ret": 0.0543
+          },
+          "pvalues": {
+            "const": 0.016743,
+            "brent_usd_ret": 0.563118
+          },
+          "tvalues": {
+            "const": 2.392,
+            "brent_usd_ret": 0.578
+          }
+        },
+        "vs_brent_inr": {
+          "n_obs": 129,
+          "r2": 0.00575,
+          "adj_r2": -0.00208,
+          "params": {
+            "const": 0.01102,
+            "brent_inr_ret": 0.0301
+          },
+          "pvalues": {
+            "const": 0.018239,
+            "brent_inr_ret": 0.737632
+          },
+          "tvalues": {
+            "const": 2.361,
+            "brent_inr_ret": 0.335
+          }
+        },
+        "vs_usd_inr": {
+          "n_obs": 129,
+          "r2": 0.25769,
+          "adj_r2": 0.25184,
+          "params": {
+            "const": 0.01623,
+            "usd_inr_ret": -1.7924
+          },
+          "pvalues": {
+            "const": 4e-06,
+            "usd_inr_ret": 3.7e-05
+          },
+          "tvalues": {
+            "const": 4.619,
+            "usd_inr_ret": -4.127
+          }
+        },
+        "two_factor_usd_fx": {
+          "n_obs": 129,
+          "r2": 0.2959,
+          "adj_r2": 0.28473,
+          "params": {
+            "const": 0.0154,
+            "brent_usd_ret": 0.08101,
+            "usd_inr_ret": -1.87734
+          },
+          "pvalues": {
+            "const": 9e-06,
+            "brent_usd_ret": 0.181093,
+            "usd_inr_ret": 3e-06
+          },
+          "tvalues": {
+            "const": 4.429,
+            "brent_usd_ret": 1.337,
+            "usd_inr_ret": -4.645
+          }
+        }
+      }
+    }
+  },
+  "regimes": {
+    "vol_q75_threshold": 15.48,
+    "vix_q75_threshold": 18.06,
+    "crude_regimes": [
+      {
+        "regime": "Rising Crude (20D Brent INR > +3%)",
+        "n_days": 1122,
+        "pct_of_sample": 43.0,
+        "nifty50_ann_ret_pct": 10.48,
+        "nifty500_ann_ret_pct": 9.37,
+        "nifty50_ann_vol_pct": 14.74,
+        "nifty500_ann_vol_pct": 14.85,
+        "corr_brent_usd_n50": -0.103,
+        "corr_brent_inr_n50": -0.1298,
+        "corr_brent_inr_n500": -0.1272,
+        "corr_usd_inr_n50": -0.1834,
+        "corr_usd_inr_n500": -0.1804,
+        "beta_n50_brent_inr": -0.0507,
+        "beta_n500_brent_inr": -0.05,
+        "beta_n50_usd_inr": -0.4623,
+        "beta_n500_usd_inr": -0.4583
+      },
+      {
+        "regime": "Range-Bound Crude (-3% to +3%)",
+        "n_days": 659,
+        "pct_of_sample": 25.2,
+        "nifty50_ann_ret_pct": 24.94,
+        "nifty500_ann_ret_pct": 26.67,
+        "nifty50_ann_vol_pct": 12.57,
+        "nifty500_ann_vol_pct": 12.65,
+        "corr_brent_usd_n50": 0.0873,
+        "corr_brent_inr_n50": 0.0639,
+        "corr_brent_inr_n500": 0.0586,
+        "corr_usd_inr_n50": -0.1239,
+        "corr_usd_inr_n500": -0.1086,
+        "beta_n50_brent_inr": 0.0257,
+        "beta_n500_brent_inr": 0.0238,
+        "beta_n50_usd_inr": -0.2728,
+        "beta_n500_usd_inr": -0.2407
+      },
+      {
+        "regime": "Falling Crude (20D Brent INR < -3%)",
+        "n_days": 829,
+        "pct_of_sample": 31.8,
+        "nifty50_ann_ret_pct": 6.78,
+        "nifty500_ann_ret_pct": 10.0,
+        "nifty50_ann_vol_pct": 19.92,
+        "nifty500_ann_vol_pct": 19.62,
+        "corr_brent_usd_n50": 0.1469,
+        "corr_brent_inr_n50": 0.1278,
+        "corr_brent_inr_n500": 0.1137,
+        "corr_usd_inr_n50": -0.111,
+        "corr_usd_inr_n500": -0.1111,
+        "beta_n50_brent_inr": 0.0479,
+        "beta_n500_brent_inr": 0.042,
+        "beta_n50_usd_inr": -0.3281,
+        "beta_n500_usd_inr": -0.3234
+      }
+    ],
+    "rupee_regimes": [
+      {
+        "regime": "Weakening Rupee (20D USD/INR > +0.5%)",
+        "n_days": 964,
+        "pct_of_sample": 36.9,
+        "nifty50_ann_ret_pct": 2.33,
+        "nifty500_ann_ret_pct": 0.46,
+        "nifty50_ann_vol_pct": 19.45,
+        "nifty500_ann_vol_pct": 19.34,
+        "corr_brent_usd_n50": 0.063,
+        "corr_brent_inr_n50": 0.0373,
+        "corr_brent_inr_n500": 0.0233,
+        "corr_usd_inr_n50": -0.1682,
+        "corr_usd_inr_n500": -0.1667,
+        "beta_n50_brent_inr": 0.0136,
+        "beta_n500_brent_inr": 0.0085,
+        "beta_n50_usd_inr": -0.4456,
+        "beta_n500_usd_inr": -0.4388
+      },
+      {
+        "regime": "Stable Rupee (-0.5% to +0.5%)",
+        "n_days": 953,
+        "pct_of_sample": 36.5,
+        "nifty50_ann_ret_pct": 18.59,
+        "nifty500_ann_ret_pct": 23.28,
+        "nifty50_ann_vol_pct": 13.92,
+        "nifty500_ann_vol_pct": 14.02,
+        "corr_brent_usd_n50": -0.0043,
+        "corr_brent_inr_n50": -0.0199,
+        "corr_brent_inr_n500": -0.0248,
+        "corr_usd_inr_n50": -0.1137,
+        "corr_usd_inr_n500": -0.0997,
+        "beta_n50_brent_inr": -0.008,
+        "beta_n500_brent_inr": -0.01,
+        "beta_n50_usd_inr": -0.3342,
+        "beta_n500_usd_inr": -0.2952
+      },
+      {
+        "regime": "Strengthening Rupee (20D USD/INR < -0.5%)",
+        "n_days": 693,
+        "pct_of_sample": 26.6,
+        "nifty50_ann_ret_pct": 19.99,
+        "nifty500_ann_ret_pct": 19.85,
+        "nifty50_ann_vol_pct": 13.53,
+        "nifty500_ann_vol_pct": 13.35,
+        "corr_brent_usd_n50": 0.0857,
+        "corr_brent_inr_n50": 0.0704,
+        "corr_brent_inr_n500": 0.0718,
+        "corr_usd_inr_n50": -0.0864,
+        "corr_usd_inr_n500": -0.0893,
+        "beta_n50_brent_inr": 0.0276,
+        "beta_n500_brent_inr": 0.0278,
+        "beta_n50_usd_inr": -0.2097,
+        "beta_n500_usd_inr": -0.2138
+      }
+    ],
+    "volatility_regimes": [
+      {
+        "regime": "High Volatility (20D Vol >= 15.5%)",
+        "n_days": 653,
+        "pct_of_sample": 25.0,
+        "nifty50_ann_ret_pct": 20.67,
+        "nifty500_ann_ret_pct": 21.71,
+        "nifty50_ann_vol_pct": 25.78,
+        "nifty500_ann_vol_pct": 25.05,
+        "corr_brent_usd_n50": 0.0608,
+        "corr_brent_inr_n50": 0.0403,
+        "corr_brent_inr_n500": 0.0376,
+        "corr_usd_inr_n50": -0.1524,
+        "corr_usd_inr_n500": -0.1515,
+        "beta_n50_brent_inr": 0.0164,
+        "beta_n500_brent_inr": 0.0149,
+        "beta_n50_usd_inr": -0.5191,
+        "beta_n500_usd_inr": -0.5017
+      },
+      {
+        "regime": "Normal / Low Volatility (20D Vol < 15.5%)",
+        "n_days": 1957,
+        "pct_of_sample": 75.0,
+        "nifty50_ann_ret_pct": 10.38,
+        "nifty500_ann_ret_pct": 11.34,
+        "nifty50_ann_vol_pct": 11.14,
+        "nifty500_ann_vol_pct": 11.58,
+        "corr_brent_usd_n50": 0.0333,
+        "corr_brent_inr_n50": 0.0093,
+        "corr_brent_inr_n500": -0.0075,
+        "corr_usd_inr_n50": -0.1377,
+        "corr_usd_inr_n500": -0.13,
+        "beta_n50_brent_inr": 0.0032,
+        "beta_n500_brent_inr": -0.0027,
+        "beta_n50_usd_inr": -0.2767,
+        "beta_n500_usd_inr": -0.2717
+      }
+    ],
+    "vix_regimes": [
+      {
+        "regime": "High VIX (India VIX >= 18.1)",
+        "n_days": 653,
+        "pct_of_sample": 25.0,
+        "nifty50_ann_ret_pct": -8.96,
+        "nifty500_ann_ret_pct": -7.67,
+        "nifty50_ann_vol_pct": 25.41,
+        "nifty500_ann_vol_pct": 24.74,
+        "corr_brent_usd_n50": 0.0617,
+        "corr_brent_inr_n50": 0.0381,
+        "corr_brent_inr_n500": 0.0365,
+        "corr_usd_inr_n50": -0.1744,
+        "corr_usd_inr_n500": -0.171,
+        "beta_n50_brent_inr": 0.0155,
+        "beta_n500_brent_inr": 0.0144,
+        "beta_n50_usd_inr": -0.5834,
+        "beta_n500_usd_inr": -0.5568
+      },
+      {
+        "regime": "Normal VIX (India VIX < 18.1)",
+        "n_days": 1957,
+        "pct_of_sample": 75.0,
+        "nifty50_ann_ret_pct": 20.27,
+        "nifty500_ann_ret_pct": 21.15,
+        "nifty50_ann_vol_pct": 11.39,
+        "nifty500_ann_vol_pct": 11.78,
+        "corr_brent_usd_n50": 0.0334,
+        "corr_brent_inr_n50": 0.0144,
+        "corr_brent_inr_n500": -0.0037,
+        "corr_usd_inr_n50": -0.1107,
+        "corr_usd_inr_n500": -0.1074,
+        "beta_n50_brent_inr": 0.005,
+        "beta_n500_brent_inr": -0.0013,
+        "beta_n50_usd_inr": -0.228,
+        "beta_n500_usd_inr": -0.2289
+      }
+    ]
+  },
+  "out_of_sample": {
+    "rule_definition": "Dual Macro Pressure Alert: 20D Brent(INR) > +5% AND 20D USD/INR > +0.5%",
+    "train_2016_2023": {
+      "split": "In-Sample Train (2016-2023)",
+      "total_days": 1887,
+      "alert_days": 293,
+      "alert_pct": 15.5,
+      "alert_on_n50_fwd20d_mean_pct": 0.79,
+      "alert_off_n50_fwd20d_mean_pct": 1.28,
+      "alert_on_n500_fwd20d_mean_pct": 0.7,
+      "alert_off_n500_fwd20d_mean_pct": 1.4,
+      "alert_on_n500_neg_prob_pct": 37.5,
+      "alert_off_n500_neg_prob_pct": 32.7,
+      "alert_on_n500_fwd20d_vol_pct": 4.54,
+      "alert_off_n500_fwd20d_vol_pct": 5.16
+    },
+    "test_2024_latest": {
+      "split": "Out-of-Sample Test (2024-Latest)",
+      "total_days": 703,
+      "alert_days": 117,
+      "alert_pct": 16.6,
+      "alert_on_n50_fwd20d_mean_pct": 0.87,
+      "alert_off_n50_fwd20d_mean_pct": 0.5,
+      "alert_on_n500_fwd20d_mean_pct": 1.06,
+      "alert_off_n500_fwd20d_mean_pct": 0.59,
+      "alert_on_n500_neg_prob_pct": 40.2,
+      "alert_off_n500_neg_prob_pct": 37.7,
+      "alert_on_n500_fwd20d_vol_pct": 3.8,
+      "alert_off_n500_fwd20d_vol_pct": 3.97
+    },
+    "fx_vix_rule_definition": "FX + VIX Stress Alert: 20D USD/INR > +1.0% AND India VIX >= 18",
+    "fx_vix_train": {
+      "split": "FX+VIX Train (2016-2023)",
+      "total_days": 1887,
+      "alert_days": 183,
+      "alert_pct": 9.7,
+      "alert_on_n50_fwd20d_mean_pct": 2.77,
+      "alert_off_n50_fwd20d_mean_pct": 1.03,
+      "alert_on_n500_fwd20d_mean_pct": 2.85,
+      "alert_off_n500_fwd20d_mean_pct": 1.13,
+      "alert_on_n500_neg_prob_pct": 24.6,
+      "alert_off_n500_neg_prob_pct": 34.4,
+      "alert_on_n500_fwd20d_vol_pct": 6.86,
+      "alert_off_n500_fwd20d_vol_pct": 4.82
+    },
+    "fx_vix_test": {
+      "split": "FX+VIX Test (2024-Latest)",
+      "total_days": 703,
+      "alert_days": 36,
+      "alert_pct": 5.1,
+      "alert_on_n50_fwd20d_mean_pct": 1.45,
+      "alert_off_n50_fwd20d_mean_pct": 0.52,
+      "alert_on_n500_fwd20d_mean_pct": 3.06,
+      "alert_off_n500_fwd20d_mean_pct": 0.54,
+      "alert_on_n500_neg_prob_pct": 33.3,
+      "alert_off_n500_neg_prob_pct": 38.4,
+      "alert_on_n500_fwd20d_vol_pct": 4.28,
+      "alert_off_n500_fwd20d_vol_pct": 3.89
+    }
+  },
+  "spread_and_tail_risk": {
+    "spread_500_minus_50": {
+      "weekly_vs_usd_inr": {
+        "n_obs": 560,
+        "r2": 0.00107,
+        "adj_r2": -0.00072,
+        "params": {
+          "const": 0.0002,
+          "usd_inr_ret": 0.02249
+        },
+        "pvalues": {
+          "const": 0.326745,
+          "usd_inr_ret": 0.524661
+        },
+        "tvalues": {
+          "const": 0.981,
+          "usd_inr_ret": 0.636
+        }
+      },
+      "monthly_vs_usd_inr": {
+        "n_obs": 129,
+        "r2": 0.00126,
+        "adj_r2": -0.0066,
+        "params": {
+          "const": 0.00105,
+          "usd_inr_ret": -0.0264
+        },
+        "pvalues": {
+          "const": 0.258473,
+          "usd_inr_ret": 0.655042
+        },
+        "tvalues": {
+          "const": 1.13,
+          "usd_inr_ret": -0.447
+        }
+      },
+      "weekly_vs_brent_inr": {
+        "n_obs": 560,
+        "r2": 0.00233,
+        "adj_r2": 0.00054,
+        "params": {
+          "const": 0.0002,
+          "brent_inr_ret": 0.00405
+        },
+        "pvalues": {
+          "const": 0.324272,
+          "brent_inr_ret": 0.38618
+        },
+        "tvalues": {
+          "const": 0.986,
+          "brent_inr_ret": 0.867
+        }
+      }
+    },
+    "tail_risk": {
+      "nifty50": {
+        "max_drawdown_pct": -38.44,
+        "max_drawdown_date": "2020-03-23",
+        "worst_day_pct": -12.98,
+        "worst_month_pct": -23.25,
+        "var_95_20d_pct": -5.59,
+        "sharpe_approx": 0.8
+      },
+      "nifty500": {
+        "max_drawdown_pct": -38.3,
+        "max_drawdown_date": "2020-03-23",
+        "worst_day_pct": -12.81,
+        "worst_month_pct": -24.25,
+        "var_95_20d_pct": -6.18,
+        "sharpe_approx": 0.87
+      }
+    }
+  },
+  "robustness_calendar": {
+    "n_all_nse_days": 2630,
+    "n_strict_common_days": 2555,
+    "pairwise_comparison": {
+      "brent_usd__vs__nifty50": {
+        "nse_aligned_ffill": 0.0494,
+        "strict_inner_join": 0.0503,
+        "diff": 0.001
+      },
+      "brent_inr__vs__nifty50": {
+        "nse_aligned_ffill": 0.028,
+        "strict_inner_join": 0.0299,
+        "diff": 0.0019
+      },
+      "brent_inr__vs__nifty500": {
+        "nse_aligned_ffill": 0.0195,
+        "strict_inner_join": 0.0215,
+        "diff": 0.002
+      },
+      "usd_inr__vs__nifty50": {
+        "nse_aligned_ffill": -0.1386,
+        "strict_inner_join": -0.1338,
+        "diff": 0.0047
+      }
+    }
+  },
+  "headline_summary": {
+    "headline": "USD/INR is India's dominant equity stress gauge (monthly corr -0.52, weekly -0.35; FX beta more than doubles from -0.23 in calm markets to -0.56 in high-VIX regimes), whereas Brent crude's 10Y unconditional correlation averages near zero (-0.01 weekly) only because supply and demand shocks flip its 60-day rolling link between +0.70 and -0.58.",
+    "key_numbers": {
+      "fx_n50_daily_corr": -0.1386,
+      "fx_n500_daily_corr": -0.1354,
+      "fx_n50_weekly_corr": -0.3464,
+      "fx_n500_weekly_corr": -0.3329,
+      "fx_n50_monthly_corr": -0.5187,
+      "brent_usd_n50_weekly_corr": 0.0199,
+      "brent_inr_n50_weekly_corr": -0.0241,
+      "brent_inr_n500_weekly_corr": -0.013,
+      "beta_n50_usd_inr_weekly": -1.05368,
+      "beta_n500_usd_inr_weekly": -1.03119,
+      "roll_60d_brent_inr_n500_min": -0.5813,
+      "roll_60d_brent_inr_n500_max": 0.7023
+    }
+  }
+}

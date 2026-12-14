@@ -1,0 +1,15 @@
+Field,Unit,Source / Formula,Description
+date,Trading Date (YYYY-MM-DD),NSE Trading Calendar,Aligned Indian equity trading day
+brent_usd,USD / barrel,Yahoo Finance (BZ=F),ICE Brent Crude front-month settlement price; forward-filled up to 3 slots on US/UK holidays
+usd_inr,INR per 1 USD,Yahoo Finance (INR=X),USD/INR spot exchange rate; forward-filled on global FX gaps
+brent_inr,INR / barrel,Derived (brent_usd * usd_inr),Brent crude price translated into Indian Rupees
+nifty50,Index Points,Yahoo Finance (^NSEI),Nifty 50 Price Return Index close (excludes dividend reinvestment)
+nifty500,Index Points,Yahoo Finance (^CRSLDX),Nifty 500 Price Return Index close (excludes dividend reinvestment)
+india_vix,Annualized %,Yahoo Finance (^INDIAVIX),NSE India VIX implied volatility index (auxiliary regime indicator)
+brent_ffill_flag,Binary (0/1),Derived Cleaning Flag,1 if Brent USD was forward-filled on an NSE open / US holiday day
+usd_inr_ffill_flag,Binary (0/1),Derived Cleaning Flag,1 if USD/INR was forward-filled on an NSE open day
+vix_ffill_flag,Binary (0/1),Derived Cleaning Flag,1 if India VIX was forward-filled on an NSE open day
+<series>_ret,Decimal Return,Derived: P_t / P_{t-1} - 1,Simple percentage return at Daily / Weekly / Monthly / Annual frequency
+<series>_log_ret,Log Return,Derived: ln(P_t / P_{t-1}),Continuously compounded log return at Daily / Weekly / Monthly / Annual frequency
+nifty50_vol_20d,Annualized %,Derived: 20D std * sqrt(252) * 100,20-trading-day annualized realized volatility of Nifty 50 returns
+brent_inr_vol_20d,Annualized %,Derived: 20D std * sqrt(252) * 100,20-trading-day annualized realized volatility of Brent (INR) returns

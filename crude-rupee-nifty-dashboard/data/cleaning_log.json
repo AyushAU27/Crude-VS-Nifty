@@ -1,0 +1,188 @@
+{
+  "generated_at_utc": "2026-12-14 07:19:34 UTC",
+  "analysis_start": "2016-04-01",
+  "analysis_end": "2026-12-14",
+  "row_counts": {
+    "daily": 2630,
+    "weekly": 560,
+    "monthly": 129,
+    "annual": 10
+  },
+  "tickers": {
+    "brent_usd": {
+      "symbol": "BZ=F",
+      "name": "Brent Crude Oil Futures",
+      "unit": "USD per barrel",
+      "source": "Yahoo Finance (ICE Brent Crude Front-Month Futures, BZ=F)"
+    },
+    "usd_inr": {
+      "symbol": "INR=X",
+      "name": "USD/INR Spot Exchange Rate",
+      "unit": "INR per 1 USD",
+      "source": "Yahoo Finance (FX Spot Rate, INR=X)"
+    },
+    "nifty50": {
+      "symbol": "^NSEI",
+      "name": "Nifty 50 Index (Price Return)",
+      "unit": "Index Points",
+      "source": "Yahoo Finance / NSE India (Nifty 50 Price Return Index, ^NSEI)"
+    },
+    "nifty500": {
+      "symbol": "^CRSLDX",
+      "name": "Nifty 500 Index (Price Return)",
+      "unit": "Index Points",
+      "source": "Yahoo Finance / NSE India (Nifty 500 Price Return Index, ^CRSLDX)"
+    },
+    "india_vix": {
+      "symbol": "^INDIAVIX",
+      "name": "India VIX Volatility Index",
+      "unit": "Annualized % Implied Volatility",
+      "source": "Yahoo Finance / NSE India (India VIX, ^INDIAVIX)"
+    }
+  },
+  "cleaning_log": [
+    {
+      "series": "brent_usd",
+      "symbol": "BZ=F",
+      "raw_rows": 2754,
+      "raw_start": "2016-01-04",
+      "raw_end": "2026-12-14",
+      "non_positive_removed": 0,
+      "fx_glitches_interpolated": 0,
+      "extreme_moves_gt_25pct": [],
+      "clean_rows": 2754
+    },
+    {
+      "series": "usd_inr",
+      "symbol": "INR=X",
+      "raw_rows": 2849,
+      "raw_start": "2016-01-01",
+      "raw_end": "2026-12-14",
+      "non_positive_removed": 0,
+      "fx_glitches_interpolated": 0,
+      "extreme_moves_gt_25pct": [],
+      "clean_rows": 2849
+    },
+    {
+      "series": "nifty50",
+      "symbol": "^NSEI",
+      "raw_rows": 2697,
+      "raw_start": "2016-01-04",
+      "raw_end": "2026-12-14",
+      "non_positive_removed": 0,
+      "fx_glitches_interpolated": 0,
+      "extreme_moves_gt_25pct": [],
+      "clean_rows": 2697
+    },
+    {
+      "series": "nifty500",
+      "symbol": "^CRSLDX",
+      "raw_rows": 2694,
+      "raw_start": "2016-01-01",
+      "raw_end": "2026-12-14",
+      "non_positive_removed": 0,
+      "fx_glitches_interpolated": 0,
+      "extreme_moves_gt_25pct": [],
+      "clean_rows": 2694
+    },
+    {
+      "series": "india_vix",
+      "symbol": "^INDIAVIX",
+      "raw_rows": 2684,
+      "raw_start": "2016-01-01",
+      "raw_end": "2026-12-14",
+      "non_positive_removed": 0,
+      "fx_glitches_interpolated": 0,
+      "extreme_moves_gt_25pct": [
+        {
+          "date": "2016-09-29",
+          "close": 18.45,
+          "pct_change": 33.21
+        },
+        {
+          "date": "2019-05-23",
+          "close": 19.41,
+          "pct_change": -29.75
+        },
+        {
+          "date": "2020-02-28",
+          "close": 23.24,
+          "pct_change": 30.78
+        },
+        {
+          "date": "2020-03-12",
+          "close": 41.16,
+          "pct_change": 30.42
+        },
+        {
+          "date": "2020-03-13",
+          "close": 51.47,
+          "pct_change": 25.05
+        },
+        {
+          "date": "2020-05-04",
+          "close": 43.67,
+          "pct_change": 28.48
+        },
+        {
+          "date": "2022-02-24",
+          "close": 31.98,
+          "pct_change": 30.32
+        },
+        {
+          "date": "2024-06-04",
+          "close": 26.75,
+          "pct_change": 27.75
+        },
+        {
+          "date": "2024-06-05",
+          "close": 18.89,
+          "pct_change": -29.38
+        },
+        {
+          "date": "2024-08-05",
+          "close": 20.37,
+          "pct_change": 42.25
+        },
+        {
+          "date": "2025-04-07",
+          "close": 22.79,
+          "pct_change": 65.63
+        },
+        {
+          "date": "2026-03-02",
+          "close": 17.13,
+          "pct_change": 25.04
+        },
+        {
+          "date": "2026-07-08",
+          "close": 14.68,
+          "pct_change": 26.01
+        }
+      ],
+      "clean_rows": 2684
+    },
+    {
+      "alignment_summary": {
+        "calendar_basis": "Indian NSE Equity Trading Days (Nifty 50 & Nifty 500 common dates)",
+        "total_aligned_days_with_buffer": 2690,
+        "leading_incomplete_rows_dropped": 0,
+        "nse_days_brent_ffilled": 73,
+        "nse_days_usd_inr_ffilled": 4,
+        "nse_days_vix_ffilled": 10,
+        "global_brent_days_dropped_indian_holidays": 137,
+        "global_fx_days_dropped_indian_holidays": 163
+      }
+    }
+  ],
+  "alignment_meta": {
+    "calendar_basis": "Indian NSE Equity Trading Days (Nifty 50 & Nifty 500 common dates)",
+    "total_aligned_days_with_buffer": 2690,
+    "leading_incomplete_rows_dropped": 0,
+    "nse_days_brent_ffilled": 73,
+    "nse_days_usd_inr_ffilled": 4,
+    "nse_days_vix_ffilled": 10,
+    "global_brent_days_dropped_indian_holidays": 137,
+    "global_fx_days_dropped_indian_holidays": 163
+  }
+}
